@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated_at": "2026-12-15T12:14:24Z",
+  "updated_at": "2026-12-17T08:35:15Z",
   "settings": {
     "regnoPattern": "^[0-9]{2}[A-Z]{3}[0-9]{4}$",
     "timeZone": "Asia/Kolkata"
@@ -90,6 +90,42 @@
         {
           "opened_at": "2026-12-15T12:14:24Z",
           "closes_at": "2026-12-15T15:14:24Z",
+          "closed_at": null
+        }
+      ]
+    },
+    {
+      "id": "1712202614001700",
+      "title": "1712202614001700",
+      "questions": [
+        "E16",
+        "E15",
+        "E14",
+        "E13",
+        "E12",
+        "E11",
+        "E10",
+        "E09",
+        "E08",
+        "E07",
+        "E06b",
+        "E06a",
+        "E05b",
+        "E05a",
+        "E04b",
+        "E04a",
+        "E03b",
+        "E03a",
+        "E02b",
+        "E02a",
+        "E01c",
+        "E01b",
+        "E01a"
+      ],
+      "windows": [
+        {
+          "opened_at": "2026-12-17T08:35:15Z",
+          "closes_at": "2026-12-17T18:35:15Z",
           "closed_at": null
         }
       ]
